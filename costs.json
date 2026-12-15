@@ -1,0 +1,480 @@
+{
+  "date": "2026-12-15",
+  "source": "https://ollama.com/search?c=cloud&o=newest",
+  "models": [
+    {
+      "name": "ergo",
+      "peak": {
+        "input": 1.1,
+        "cached": 0.033,
+        "output": 3.3
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 1100000000000.0,
+      "url": "https://ollama.com/library/ergo",
+      "caps": [
+        "thinking",
+        "tools"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "1.1T parameters",
+      "updated": "Dec 1, 2026"
+    },
+    {
+      "name": "glm-5.4",
+      "peak": {
+        "input": 1.4,
+        "cached": 0.26,
+        "output": 4.4
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 744000000000.0,
+      "url": "https://ollama.com/library/glm-5.4",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "744B parameters",
+      "updated": "Dec 1, 2026"
+    },
+    {
+      "name": "hy4",
+      "peak": {
+        "input": 0.834,
+        "cached": 0.042,
+        "output": 2.501
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 774000000000.0,
+      "url": "https://ollama.com/library/hy4",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "774B parameters",
+      "updated": "Nov 19, 2026"
+    },
+    {
+      "name": "inkling-2-small",
+      "peak": {
+        "input": 0.3,
+        "cached": 0.03,
+        "output": 1.0
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 594000000000.0,
+      "url": "https://ollama.com/library/inkling-2-small",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "594B parameters",
+      "updated": "Nov 12, 2026"
+    },
+    {
+      "name": "kimi-k3.1-pro",
+      "peak": {
+        "input": 2.0,
+        "cached": 0.2,
+        "output": 10.0
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 2810000000000.0,
+      "url": "https://ollama.com/library/kimi-k3.1-pro",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "2.81T parameters",
+      "updated": "Nov 4, 2026"
+    },
+    {
+      "name": "minimax-m3.1-flash",
+      "peak": {
+        "input": 0.15,
+        "cached": 0.015,
+        "output": 0.6
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 976000.0,
+      "size": 428000000000.0,
+      "url": "https://ollama.com/library/minimax-m3.1-flash",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "976K tokens",
+      "size_text": "428B parameters",
+      "updated": "Oct 19, 2026"
+    },
+    {
+      "name": "beam",
+      "peak": {
+        "input": 0.125,
+        "cached": 0.015,
+        "output": 0.4
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 501000000000.0,
+      "url": "https://ollama.com/library/beam",
+      "caps": [
+        "thinking",
+        "tools"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "501B parameters",
+      "updated": "Oct 16, 2026"
+    },
+    {
+      "name": "muse-spark-open",
+      "peak": {
+        "input": 1.25,
+        "cached": 0.15,
+        "output": 4.25
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 822000000000.0,
+      "url": "https://ollama.com/library/muse-spark-open",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "822B parameters",
+      "updated": "Oct 15, 2026"
+    },
+    {
+      "name": "mistral-large-4",
+      "peak": {
+        "input": 0.7,
+        "cached": 0.07,
+        "output": 2.1
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 1050000000000.0,
+      "url": "https://ollama.com/library/mistral-large-4",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "1.05T parameters",
+      "updated": "Oct 6, 2026"
+    },
+    {
+      "name": "clef",
+      "peak": {
+        "input": 0.24,
+        "cached": null,
+        "output": null
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 64000.0,
+      "size": 27400000000.0,
+      "url": "https://ollama.com/library/clef",
+      "caps": [
+        "decision",
+        "vision"
+      ],
+      "context_text": "64K tokens",
+      "size_text": "27.4B parameters",
+      "updated": "Oct 14, 2026"
+    },
+    {
+      "name": "mimo-v2.6-flash",
+      "peak": {
+        "input": 0.14,
+        "cached": 0.0028,
+        "output": 0.28
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 309000000000.0,
+      "url": "https://ollama.com/library/mimo-v2.6-flash",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "309B parameters",
+      "updated": "Sep 22, 2026"
+    },
+    {
+      "name": "mimo-v2.6-pro",
+      "peak": {
+        "input": 0.435,
+        "cached": 0.0036,
+        "output": 0.87
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 1020000000000.0,
+      "url": "https://ollama.com/library/mimo-v2.6-pro",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "1.02T parameters",
+      "updated": "Sep 22, 2026"
+    },
+    {
+      "name": "deepseek-v4.1-flash",
+      "peak": {
+        "input": 0.3,
+        "cached": 0.006,
+        "output": 1.2
+      },
+      "off": {
+        "input": 0.15,
+        "cached": 0.003,
+        "output": 0.6
+      },
+      "context": 1000000.0,
+      "size": 763000000000.0,
+      "url": "https://ollama.com/library/deepseek-v4.1-flash",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "763B parameters",
+      "updated": "Dec 14, 2026"
+    },
+    {
+      "name": "glm-5.3-flash",
+      "peak": {
+        "input": 0.15,
+        "cached": 0.03,
+        "output": 0.5
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 321000000000.0,
+      "url": "https://ollama.com/library/glm-5.3-flash",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "321B parameters",
+      "updated": "Aug 26, 2026"
+    },
+    {
+      "name": "glm-5.3",
+      "peak": {
+        "input": 1.4,
+        "cached": 0.26,
+        "output": 4.4
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 753000000000.0,
+      "url": "https://ollama.com/library/glm-5.3",
+      "caps": [
+        "thinking",
+        "tools"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "753B parameters",
+      "updated": "Aug 28, 2026"
+    },
+    {
+      "name": "kimi-k3",
+      "peak": {
+        "input": 3.0,
+        "cached": 0.3,
+        "output": 15.0
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 2810000000000.0,
+      "url": "https://ollama.com/library/kimi-k3",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "2.81T parameters",
+      "updated": "Jul 27, 2026"
+    },
+    {
+      "name": "glm-5.2",
+      "peak": {
+        "input": 1.4,
+        "cached": 0.26,
+        "output": 4.4
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 976000.0,
+      "size": 756000000000.0,
+      "url": "https://ollama.com/library/glm-5.2",
+      "caps": [
+        "thinking",
+        "tools"
+      ],
+      "context_text": "976K tokens",
+      "size_text": "756B parameters",
+      "updated": "Jun 16, 2026"
+    },
+    {
+      "name": "kimi-k2.7-code",
+      "peak": {
+        "input": 0.95,
+        "cached": 0.19,
+        "output": 4.0
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 256000.0,
+      "size": 1040000000000.0,
+      "url": "https://ollama.com/library/kimi-k2.7-code",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "256K tokens",
+      "size_text": "1.04T parameters",
+      "updated": "Jun 13, 2026"
+    },
+    {
+      "name": "nemotron-3-ultra",
+      "peak": {
+        "input": 0.1,
+        "cached": 0.1,
+        "output": 3.0
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 256000.0,
+      "size": 550000000000.0,
+      "url": "https://ollama.com/library/nemotron-3-ultra",
+      "caps": [
+        "thinking",
+        "tools"
+      ],
+      "context_text": "256K tokens",
+      "size_text": "550B parameters",
+      "updated": "Jun 4, 2026"
+    },
+    {
+      "name": "minimax-m3",
+      "peak": {
+        "input": 0.6,
+        "cached": 0.12,
+        "output": 2.4
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 512000.0,
+      "size": null,
+      "url": "https://ollama.com/library/minimax-m3",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "512K tokens",
+      "size_text": "",
+      "updated": "Jun 1, 2026"
+    }
+  ]
+}

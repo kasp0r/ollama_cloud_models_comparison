@@ -39,6 +39,7 @@
   th.group { text-align: center; font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
   th.sortable { cursor: pointer; }
   th.sortable:hover { color: var(--accent); }
+  th.sortable:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
   th .arrow { font-size: .7em; color: var(--accent); }
   tbody tr:nth-child(even) { background: var(--striped); }
   tbody tr:hover { background: #f0fdfa; }
@@ -168,27 +169,27 @@
     20 models, sorted newest first. Click a column header to sort.
   </p>
   <div class="controls">
-    <input id="filter" type="search" placeholder="Filter models&hellip;" autofocus>
+    <input id="filter" type="search" placeholder="Filter models&hellip;" aria-label="Filter models" autofocus>
   </div>
  <p class="legend">▲ price increased &nbsp;·&nbsp; ▼ price decreased &nbsp;·&nbsp; since snapshot 2026-12-04 &nbsp;·&nbsp; raw data: <a href="history.jsonl">history.jsonl</a></p>
   <table id="costs">
     <thead>
       <tr>
-        <th rowspan="2" class="sortable" data-col="model">Model <span class="arrow"></span></th>
+        <th rowspan="2" class="sortable" tabindex="0" aria-sort="none" data-col="model">Model <span class="arrow"></span></th>
         <th colspan="3" class="group">Peak ($ / 1M tokens)</th>
         <th colspan="3" class="group">Off-Peak ($ / 1M tokens)</th>
-        <th rowspan="2" class="sortable" data-col="savings" title="Discount of Off-Peak vs Peak rates; a range when it differs across input/cached/output">Savings <span class="arrow"></span></th>
-        <th rowspan="2" class="sortable" data-col="context" title="Context window size">Context (tokens) <span class="arrow"></span></th>
-        <th rowspan="2" class="sortable" data-col="size" title="Parameter count">Size (params) <span class="arrow"></span></th>
-        <th rowspan="2" class="sortable" data-col="updated" title="Last updated on Ollama">Updated <span class="arrow"></span></th>
+        <th rowspan="2" class="sortable" tabindex="0" aria-sort="none" data-col="savings" title="Discount of Off-Peak vs Peak rates; a range when it differs across input/cached/output">Savings <span class="arrow"></span></th>
+        <th rowspan="2" class="sortable" tabindex="0" aria-sort="none" data-col="context" title="Context window size">Context (tokens) <span class="arrow"></span></th>
+        <th rowspan="2" class="sortable" tabindex="0" aria-sort="none" data-col="size" title="Parameter count">Size (params) <span class="arrow"></span></th>
+        <th rowspan="2" class="sortable" tabindex="0" aria-sort="none" data-col="updated" title="Last updated on Ollama">Updated <span class="arrow"></span></th>
       </tr>
       <tr>
-        <th class="sortable" data-col="peak-input">Input <span class="arrow"></span></th>
-        <th class="sortable" data-col="peak-cached">Cached <span class="arrow"></span></th>
-        <th class="sortable" data-col="peak-output">Output <span class="arrow"></span></th>
-        <th class="sortable" data-col="off-input">Input <span class="arrow"></span></th>
-        <th class="sortable" data-col="off-cached">Cached <span class="arrow"></span></th>
-        <th class="sortable" data-col="off-output">Output <span class="arrow"></span></th>
+        <th class="sortable" tabindex="0" aria-sort="none" data-col="peak-input">Input <span class="arrow"></span></th>
+        <th class="sortable" tabindex="0" aria-sort="none" data-col="peak-cached">Cached <span class="arrow"></span></th>
+        <th class="sortable" tabindex="0" aria-sort="none" data-col="peak-output">Output <span class="arrow"></span></th>
+        <th class="sortable" tabindex="0" aria-sort="none" data-col="off-input">Input <span class="arrow"></span></th>
+        <th class="sortable" tabindex="0" aria-sort="none" data-col="off-cached">Cached <span class="arrow"></span></th>
+        <th class="sortable" tabindex="0" aria-sort="none" data-col="off-output">Output <span class="arrow"></span></th>
       </tr>
     </thead>
     <tbody>
@@ -359,7 +360,7 @@
         <td data-col="savings" data-sort="50.0" class="price">&minus;50%</td>
         <td data-col="context" data-sort="1000000.0">1M</td>
         <td data-col="size"    data-sort="763000000000.0">763B</td>
-        <td data-col="updated" data-sort="2026-12-11">Dec 11, 2026</td>
+        <td data-col="updated" data-sort="2026-12-14">Dec 14, 2026</td>
       </tr>
       <tr data-model="glm-5.3-flash">
         <td data-col="model"><a href="https://ollama.com/library/glm-5.3-flash">glm-5.3-flash</a><span class="badge">cloud</span><span class="cap">thinking</span><span class="cap">tools</span><span class="cap">vision</span><button class="copybtn" data-cmd="ollama run glm-5.3-flash:cloud" title="Copy: ollama run glm-5.3-flash:cloud">&#x29C9;</button></td>
@@ -494,8 +495,8 @@
     <div id="calc-results"></div>
   </section>
   <footer>
-    Generated 2026-12-11 20:48 UTC by <code>generate.py</code> &middot; Sources:
-    <a href="https://ollama.com/search?c=cloud&o=newest">ollama.com/search?c=cloud</a> and linked model pages.
+    Generated 2026-12-15 15:57 UTC by <code>generate.py</code> &middot; Sources:
+    <a href="https://ollama.com/search?c=cloud&amp;o=newest">ollama.com/search?c=cloud</a> and linked model pages.
   </footer>
 </main>
 <script type="application/json" id="model-data">[{"name":"ergo","url":"https://ollama.com/library/ergo","context":1000000.0,"size":1100000000000.0,"peak":{"input":1.1,"cached":0.033,"output":3.3},"off":{"input":null,"cached":null,"output":null}},{"name":"glm-5.4","url":"https://ollama.com/library/glm-5.4","context":1000000.0,"size":744000000000.0,"peak":{"input":1.4,"cached":0.26,"output":4.4},"off":{"input":null,"cached":null,"output":null}},{"name":"hy4","url":"https://ollama.com/library/hy4","context":1000000.0,"size":774000000000.0,"peak":{"input":0.834,"cached":0.042,"output":2.501},"off":{"input":null,"cached":null,"output":null}},{"name":"inkling-2-small","url":"https://ollama.com/library/inkling-2-small","context":1000000.0,"size":594000000000.0,"peak":{"input":0.3,"cached":0.03,"output":1.0},"off":{"input":null,"cached":null,"output":null}},{"name":"kimi-k3.1-pro","url":"https://ollama.com/library/kimi-k3.1-pro","context":1000000.0,"size":2810000000000.0,"peak":{"input":2.0,"cached":0.2,"output":10.0},"off":{"input":null,"cached":null,"output":null}},{"name":"minimax-m3.1-flash","url":"https://ollama.com/library/minimax-m3.1-flash","context":976000.0,"size":428000000000.0,"peak":{"input":0.15,"cached":0.015,"output":0.6},"off":{"input":null,"cached":null,"output":null}},{"name":"beam","url":"https://ollama.com/library/beam","context":1000000.0,"size":501000000000.0,"peak":{"input":0.125,"cached":0.015,"output":0.4},"off":{"input":null,"cached":null,"output":null}},{"name":"muse-spark-open","url":"https://ollama.com/library/muse-spark-open","context":1000000.0,"size":822000000000.0,"peak":{"input":1.25,"cached":0.15,"output":4.25},"off":{"input":null,"cached":null,"output":null}},{"name":"mistral-large-4","url":"https://ollama.com/library/mistral-large-4","context":1000000.0,"size":1050000000000.0,"peak":{"input":0.7,"cached":0.07,"output":2.1},"off":{"input":null,"cached":null,"output":null}},{"name":"clef","url":"https://ollama.com/library/clef","context":64000.0,"size":27400000000.0,"peak":{"input":0.24,"cached":null,"output":null},"off":{"input":null,"cached":null,"output":null}},{"name":"mimo-v2.6-flash","url":"https://ollama.com/library/mimo-v2.6-flash","context":1000000.0,"size":309000000000.0,"peak":{"input":0.14,"cached":0.0028,"output":0.28},"off":{"input":null,"cached":null,"output":null}},{"name":"mimo-v2.6-pro","url":"https://ollama.com/library/mimo-v2.6-pro","context":1000000.0,"size":1020000000000.0,"peak":{"input":0.435,"cached":0.0036,"output":0.87},"off":{"input":null,"cached":null,"output":null}},{"name":"deepseek-v4.1-flash","url":"https://ollama.com/library/deepseek-v4.1-flash","context":1000000.0,"size":763000000000.0,"peak":{"input":0.3,"cached":0.006,"output":1.2},"off":{"input":0.15,"cached":0.003,"output":0.6}},{"name":"glm-5.3-flash","url":"https://ollama.com/library/glm-5.3-flash","context":1000000.0,"size":321000000000.0,"peak":{"input":0.15,"cached":0.03,"output":0.5},"off":{"input":null,"cached":null,"output":null}},{"name":"glm-5.3","url":"https://ollama.com/library/glm-5.3","context":1000000.0,"size":753000000000.0,"peak":{"input":1.4,"cached":0.26,"output":4.4},"off":{"input":null,"cached":null,"output":null}},{"name":"kimi-k3","url":"https://ollama.com/library/kimi-k3","context":1000000.0,"size":2810000000000.0,"peak":{"input":3.0,"cached":0.3,"output":15.0},"off":{"input":null,"cached":null,"output":null}},{"name":"glm-5.2","url":"https://ollama.com/library/glm-5.2","context":976000.0,"size":756000000000.0,"peak":{"input":1.4,"cached":0.26,"output":4.4},"off":{"input":null,"cached":null,"output":null}},{"name":"kimi-k2.7-code","url":"https://ollama.com/library/kimi-k2.7-code","context":256000.0,"size":1040000000000.0,"peak":{"input":0.95,"cached":0.19,"output":4.0},"off":{"input":null,"cached":null,"output":null}},{"name":"nemotron-3-ultra","url":"https://ollama.com/library/nemotron-3-ultra","context":256000.0,"size":550000000000.0,"peak":{"input":0.1,"cached":0.1,"output":3.0},"off":{"input":null,"cached":null,"output":null}},{"name":"minimax-m3","url":"https://ollama.com/library/minimax-m3","context":512000.0,"size":null,"peak":{"input":0.6,"cached":0.12,"output":2.4},"off":{"input":null,"cached":null,"output":null}}]</script>
@@ -508,7 +509,7 @@ function cellValue(row, col) {
   if (!td) return null;
   if (td.dataset.sort) return parseFloat(td.dataset.sort);
   const t = td.textContent.trim().toLowerCase();
-  return (t === '' || t === '—') ? null : t;
+  return (t === '' || t === '\u2014') ? null : t;
 }
 
 function compare(va, vb, asc) {
@@ -519,17 +520,28 @@ function compare(va, vb, asc) {
   return asc ? cmp : -cmp;
 }
 
+function sortBy(th) {
+  const col = th.dataset.col;
+  const asc = th.dataset.dir !== 'asc';
+  document.querySelectorAll('th.sortable').forEach(t => {
+    t.dataset.dir = '';
+    t.querySelector('.arrow').textContent = '';
+    t.setAttribute('aria-sort', 'none');
+  });
+  th.dataset.dir = asc ? 'asc' : 'desc';
+  th.setAttribute('aria-sort', asc ? 'ascending' : 'descending');
+  th.querySelector('.arrow').textContent = asc ? '\\u25B2' : '\\u25BC';
+  rows().sort((a, b) => compare(cellValue(a, col), cellValue(b, col), asc))
+    .forEach(r => tbody.appendChild(r));
+}
+
 document.querySelectorAll('th.sortable').forEach(th => {
-  th.addEventListener('click', () => {
-    const col = th.dataset.col;
-    const asc = th.dataset.dir !== 'asc';
-    document.querySelectorAll('th.sortable').forEach(t => {
-      t.dataset.dir = ''; t.querySelector('.arrow').textContent = '';
-    });
-    th.dataset.dir = asc ? 'asc' : 'desc';
-    th.querySelector('.arrow').textContent = asc ? '\u25B2' : '\u25BC';
-    rows().sort((a, b) => compare(cellValue(a, col), cellValue(b, col), asc))
-      .forEach(r => tbody.appendChild(r));
+  th.addEventListener('click', () => sortBy(th));
+  th.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      sortBy(th);
+    }
   });
 });
 
@@ -546,10 +558,10 @@ tbody.addEventListener('click', e => {
   const btn = e.target.closest('.copybtn');
   if (!btn) return;
   const done = () => {
-    btn.textContent = '✓';
+    btn.textContent = '\u2713';
     btn.classList.add('copied');
     setTimeout(() => {
-      btn.textContent = '⧉';
+      btn.textContent = '\u29C9';
       btn.classList.remove('copied');
     }, 1500);
   };
@@ -575,8 +587,8 @@ const STORE_KEY = 'ollama-calc';
 let lastResults = [];
 
 function parseTokens(s) {
-  s = String(s).trim().toLowerCase().replace(/[,\s_]/g, '');
-  const m = s.match(/^([0-9]*\.?[0-9]+)([kmg])?$/);
+  s = String(s).trim().toLowerCase().replace(/[,\\s_]/g, '');
+  const m = s.match(/^([0-9]*\\.?[0-9]+)([kmg])?$/);
   if (!m) return NaN;
   return parseFloat(m[1]) * ({k: 1e3, m: 1e6, g: 1e9}[m[2]] || 1);
 }
