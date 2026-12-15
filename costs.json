@@ -23,7 +23,10 @@
       ],
       "context_text": "1M tokens",
       "size_text": "1.1T parameters",
-      "updated": "Dec 1, 2026"
+      "updated": "Dec 1, 2026",
+      "benchmark_status": "image-only",
+      "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
+      "benchmarks": {}
     },
     {
       "name": "glm-5.4",
@@ -47,7 +50,10 @@
       ],
       "context_text": "1M tokens",
       "size_text": "744B parameters",
-      "updated": "Dec 1, 2026"
+      "updated": "Dec 1, 2026",
+      "benchmark_status": "no-table",
+      "benchmark_note": "No benchmark table found on the Ollama model card.",
+      "benchmarks": {}
     },
     {
       "name": "hy4",
@@ -71,7 +77,10 @@
       ],
       "context_text": "1M tokens",
       "size_text": "774B parameters",
-      "updated": "Nov 19, 2026"
+      "updated": "Nov 19, 2026",
+      "benchmark_status": "no-table",
+      "benchmark_note": "No benchmark table found on the Ollama model card.",
+      "benchmarks": {}
     },
     {
       "name": "inkling-2-small",
@@ -95,7 +104,10 @@
       ],
       "context_text": "1M tokens",
       "size_text": "594B parameters",
-      "updated": "Nov 12, 2026"
+      "updated": "Nov 12, 2026",
+      "benchmark_status": "image-only",
+      "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
+      "benchmarks": {}
     },
     {
       "name": "kimi-k3.1-pro",
@@ -119,7 +131,10 @@
       ],
       "context_text": "1M tokens",
       "size_text": "2.81T parameters",
-      "updated": "Nov 4, 2026"
+      "updated": "Nov 4, 2026",
+      "benchmark_status": "no-table",
+      "benchmark_note": "No benchmark table found on the Ollama model card.",
+      "benchmarks": {}
     },
     {
       "name": "minimax-m3.1-flash",
@@ -143,7 +158,10 @@
       ],
       "context_text": "976K tokens",
       "size_text": "428B parameters",
-      "updated": "Oct 19, 2026"
+      "updated": "Oct 19, 2026",
+      "benchmark_status": "no-table",
+      "benchmark_note": "No benchmark table found on the Ollama model card.",
+      "benchmarks": {}
     },
     {
       "name": "beam",
@@ -166,7 +184,74 @@
       ],
       "context_text": "1M tokens",
       "size_text": "501B parameters",
-      "updated": "Oct 16, 2026"
+      "updated": "Oct 16, 2026",
+      "benchmark_status": "ok",
+      "benchmark_note": "Values are author-reported on the Ollama model card.",
+      "benchmarks": {
+        "swe_bench": {
+          "value": "81.6%",
+          "source_label": "SWEBench Verified",
+          "column": "Beam (BF16)",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        },
+        "terminal_bench": {
+          "value": "80.1%",
+          "source_label": "Terminal Bench v2.1",
+          "column": "Beam (BF16)",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        },
+        "aime": {
+          "value": "97.7%",
+          "source_label": "AIME 2026",
+          "column": "Beam (BF16)",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        },
+        "hle": {
+          "value": "36.0%",
+          "source_label": "HLE (no tools)",
+          "column": "Beam (BF16)",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        },
+        "gpqa": {
+          "value": "90.6%",
+          "source_label": "GPQA Diamond",
+          "column": "Beam (BF16)",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        },
+        "livecodebench": {
+          "value": "88.3%",
+          "source_label": "LiveCodeBench",
+          "column": "Beam (BF16)",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        },
+        "ifbench": {
+          "value": "79.6%",
+          "source_label": "IFBench",
+          "column": "Beam (BF16)",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        }
+      }
     },
     {
       "name": "muse-spark-open",
@@ -190,7 +275,10 @@
       ],
       "context_text": "1M tokens",
       "size_text": "822B parameters",
-      "updated": "Oct 15, 2026"
+      "updated": "Oct 15, 2026",
+      "benchmark_status": "no-table",
+      "benchmark_note": "No benchmark table found on the Ollama model card.",
+      "benchmarks": {}
     },
     {
       "name": "mistral-large-4",
@@ -214,7 +302,10 @@
       ],
       "context_text": "1M tokens",
       "size_text": "1.05T parameters",
-      "updated": "Oct 6, 2026"
+      "updated": "Oct 6, 2026",
+      "benchmark_status": "no-table",
+      "benchmark_note": "No benchmark table found on the Ollama model card.",
+      "benchmarks": {}
     },
     {
       "name": "clef",
@@ -237,7 +328,10 @@
       ],
       "context_text": "64K tokens",
       "size_text": "27.4B parameters",
-      "updated": "Oct 14, 2026"
+      "updated": "Oct 14, 2026",
+      "benchmark_status": "no-benchmarks",
+      "benchmark_note": "The model card has a benchmark table, but none of the tracked top 10.",
+      "benchmarks": {}
     },
     {
       "name": "mimo-v2.6-flash",
@@ -261,7 +355,20 @@
       ],
       "context_text": "1M tokens",
       "size_text": "309B parameters",
-      "updated": "Sep 22, 2026"
+      "updated": "Sep 22, 2026",
+      "benchmark_status": "ok",
+      "benchmark_note": "Values are author-reported on the Ollama model card.",
+      "benchmarks": {
+        "terminal_bench": {
+          "value": "28.8",
+          "source_label": "Terminal Bench 4.0",
+          "column": "MiMo-V2.6 Flash",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        }
+      }
     },
     {
       "name": "mimo-v2.6-pro",
@@ -285,7 +392,20 @@
       ],
       "context_text": "1M tokens",
       "size_text": "1.02T parameters",
-      "updated": "Sep 22, 2026"
+      "updated": "Sep 22, 2026",
+      "benchmark_status": "ok",
+      "benchmark_note": "Values are author-reported on the Ollama model card.",
+      "benchmarks": {
+        "terminal_bench": {
+          "value": "34.9",
+          "source_label": "Terminal Bench 4.0",
+          "column": "MiMo-V2.6 Pro",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        }
+      }
     },
     {
       "name": "deepseek-v4.1-flash",
@@ -309,7 +429,10 @@
       ],
       "context_text": "1M tokens",
       "size_text": "763B parameters",
-      "updated": "Dec 14, 2026"
+      "updated": "Dec 14, 2026",
+      "benchmark_status": "image-only",
+      "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
+      "benchmarks": {}
     },
     {
       "name": "glm-5.3-flash",
@@ -333,7 +456,29 @@
       ],
       "context_text": "1M tokens",
       "size_text": "321B parameters",
-      "updated": "Aug 26, 2026"
+      "updated": "Aug 26, 2026",
+      "benchmark_status": "ok",
+      "benchmark_note": "Values are author-reported on the Ollama model card.",
+      "benchmarks": {
+        "terminal_bench": {
+          "value": "84.3",
+          "source_label": "Terminal Bench 2.1",
+          "column": "GLM-5.3-Flash",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        },
+        "hle": {
+          "value": "55.3",
+          "source_label": "HLE w/ Tools",
+          "column": "GLM-5.3-Flash",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        }
+      }
     },
     {
       "name": "glm-5.3",
@@ -356,7 +501,29 @@
       ],
       "context_text": "1M tokens",
       "size_text": "753B parameters",
-      "updated": "Aug 28, 2026"
+      "updated": "Aug 28, 2026",
+      "benchmark_status": "ok",
+      "benchmark_note": "Values are author-reported on the Ollama model card.",
+      "benchmarks": {
+        "terminal_bench": {
+          "value": "28.3",
+          "source_label": "Terminal Bench 3.0",
+          "column": "GLM-5.3",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        },
+        "hle": {
+          "value": "62.5",
+          "source_label": "HLE w/ Tools",
+          "column": "GLM-5.3",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": ""
+        }
+      }
     },
     {
       "name": "kimi-k3",
@@ -380,7 +547,10 @@
       ],
       "context_text": "1M tokens",
       "size_text": "2.81T parameters",
-      "updated": "Jul 27, 2026"
+      "updated": "Jul 27, 2026",
+      "benchmark_status": "no-table",
+      "benchmark_note": "No benchmark table found on the Ollama model card.",
+      "benchmarks": {}
     },
     {
       "name": "glm-5.2",
@@ -403,7 +573,10 @@
       ],
       "context_text": "976K tokens",
       "size_text": "756B parameters",
-      "updated": "Jun 16, 2026"
+      "updated": "Jun 16, 2026",
+      "benchmark_status": "image-only",
+      "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
+      "benchmarks": {}
     },
     {
       "name": "kimi-k2.7-code",
@@ -427,7 +600,10 @@
       ],
       "context_text": "256K tokens",
       "size_text": "1.04T parameters",
-      "updated": "Jun 13, 2026"
+      "updated": "Jun 13, 2026",
+      "benchmark_status": "no-benchmarks",
+      "benchmark_note": "The model card has a benchmark table, but none of the tracked top 10.",
+      "benchmarks": {}
     },
     {
       "name": "nemotron-3-ultra",
@@ -450,7 +626,10 @@
       ],
       "context_text": "256K tokens",
       "size_text": "550B parameters",
-      "updated": "Jun 4, 2026"
+      "updated": "Jun 4, 2026",
+      "benchmark_status": "image-only",
+      "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
+      "benchmarks": {}
     },
     {
       "name": "minimax-m3",
@@ -474,7 +653,10 @@
       ],
       "context_text": "512K tokens",
       "size_text": "",
-      "updated": "Jun 1, 2026"
+      "updated": "Jun 1, 2026",
+      "benchmark_status": "image-only",
+      "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
+      "benchmarks": {}
     }
   ]
 }
