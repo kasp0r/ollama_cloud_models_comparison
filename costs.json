@@ -35,7 +35,8 @@
           "shots": "",
           "note": "Terminal-Bench 4.0, pass@1. · Hugging Face source: Model Card (https://huggingface.co/Amazon-FMR/Ergo)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://huggingface.co/Amazon-FMR/Ergo"
         }
       }
     },
@@ -119,6 +120,17 @@
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on Ollama model cards and Hugging Face.",
       "benchmarks": {
+        "gpqa": {
+          "value": "93",
+          "source_label": "GPQA Diamond",
+          "column": "Inkling 2 Small model card",
+          "metric": "diamond",
+          "shots": "",
+          "note": "Hugging Face source: Inkling 2 Small model card (https://thinkingmachines.ai/model-card/inkling-2-small/)",
+          "markers": "",
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
         "terminal_bench": {
           "value": "13.1",
           "source_label": "Terminal-Bench 4.0",
@@ -127,7 +139,8 @@
           "shots": "",
           "note": "Terminal-Bench v4.0, mini-swe-agent v2.4.6 harness · Hugging Face source: Inkling 2 Small model card (https://thinkingmachines.ai/model-card/inkling-2-small/)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://thinkingmachines.ai/model-card/inkling-2-small/"
         },
         "hle": {
           "value": "44.1",
@@ -137,7 +150,8 @@
           "shots": "",
           "note": "Text-only subset. · Hugging Face source: Inkling-2-Small model card (https://huggingface.co/thinkingmachines/Inkling-2-Small)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://huggingface.co/thinkingmachines/Inkling-2-Small"
         },
         "swe_bench": {
           "value": "97.7",
@@ -147,17 +161,8 @@
           "shots": "",
           "note": "SWE-Bench Pro v2 (Full), mini-swe-agent v2.4.6. As reported on the card; higher than the same model's Hard-subset score (86.3), pending confirmation. · Hugging Face source: Inkling 2 Small model card (thinkingmachines.ai) (https://thinkingmachines.ai/model-card/inkling-2-small/)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
-        },
-        "gpqa": {
-          "value": "93",
-          "source_label": "GPQA Diamond",
-          "column": "Inkling 2 Small model card",
-          "metric": "diamond",
-          "shots": "",
-          "note": "Hugging Face source: Inkling 2 Small model card (https://thinkingmachines.ai/model-card/inkling-2-small/)",
-          "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://thinkingmachines.ai/model-card/inkling-2-small/"
         }
       }
     },
@@ -222,7 +227,8 @@
           "shots": "",
           "note": "Codex 0.149.1 harness per the model card. · Hugging Face source: MiniMax-M3.1-Flash model card (https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
         },
         "hle": {
           "value": "43.4",
@@ -232,7 +238,8 @@
           "shots": "",
           "note": "Text-only subset, without tools. · Hugging Face source: MiniMax-M3.1-Flash model card (https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
         }
       }
     },
@@ -261,46 +268,6 @@
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on the Ollama model card.",
       "benchmarks": {
-        "swe_bench": {
-          "value": "81.6%",
-          "source_label": "SWEBench Verified",
-          "column": "Beam (BF16)",
-          "metric": "",
-          "shots": "",
-          "note": "",
-          "markers": "",
-          "source": "Ollama model card"
-        },
-        "terminal_bench": {
-          "value": "80.1%",
-          "source_label": "Terminal Bench v2.1",
-          "column": "Beam (BF16)",
-          "metric": "",
-          "shots": "",
-          "note": "",
-          "markers": "",
-          "source": "Ollama model card"
-        },
-        "aime": {
-          "value": "97.7%",
-          "source_label": "AIME 2026",
-          "column": "Beam (BF16)",
-          "metric": "",
-          "shots": "",
-          "note": "",
-          "markers": "",
-          "source": "Ollama model card"
-        },
-        "hle": {
-          "value": "36.0%",
-          "source_label": "HLE (no tools)",
-          "column": "Beam (BF16)",
-          "metric": "",
-          "shots": "",
-          "note": "",
-          "markers": "",
-          "source": "Ollama model card"
-        },
         "gpqa": {
           "value": "90.6%",
           "source_label": "GPQA Diamond",
@@ -309,7 +276,8 @@
           "shots": "",
           "note": "",
           "markers": "",
-          "source": "Ollama model card"
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/beam"
         },
         "livecodebench": {
           "value": "88.3%",
@@ -319,7 +287,41 @@
           "shots": "",
           "note": "",
           "markers": "",
-          "source": "Ollama model card"
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/beam"
+        },
+        "terminal_bench": {
+          "value": "80.1%",
+          "source_label": "Terminal Bench v2.1",
+          "column": "Beam (BF16)",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/beam"
+        },
+        "hle": {
+          "value": "36.0%",
+          "source_label": "HLE (no tools)",
+          "column": "Beam (BF16)",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/beam"
+        },
+        "aime": {
+          "value": "97.7%",
+          "source_label": "AIME 2026",
+          "column": "Beam (BF16)",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/beam"
         },
         "ifbench": {
           "value": "79.6%",
@@ -329,7 +331,19 @@
           "shots": "",
           "note": "",
           "markers": "",
-          "source": "Ollama model card"
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/beam"
+        },
+        "swe_bench": {
+          "value": "81.6%",
+          "source_label": "SWEBench Verified",
+          "column": "Beam (BF16)",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/beam"
         }
       }
     },
@@ -447,7 +461,8 @@
           "shots": "",
           "note": "",
           "markers": "",
-          "source": "Ollama model card"
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/mimo-v2.6-flash"
         }
       }
     },
@@ -485,7 +500,8 @@
           "shots": "",
           "note": "",
           "markers": "",
-          "source": "Ollama model card"
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/mimo-v2.6-pro"
         }
       }
     },
@@ -512,8 +528,8 @@
       "context_text": "1M tokens",
       "size_text": "763B parameters",
       "updated": "Dec 14, 2026",
-      "benchmark_status": "image-only",
-      "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
+      "benchmark_status": "no-table",
+      "benchmark_note": "No benchmark table found on the Ollama model card.",
       "benchmarks": {}
     },
     {
@@ -550,7 +566,8 @@
           "shots": "",
           "note": "Hugging Face reports 84.3 (Terminal-Bench 2.1).",
           "markers": "",
-          "source": "Ollama model card"
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/glm-5.3-flash"
         },
         "hle": {
           "value": "55.3",
@@ -560,7 +577,8 @@
           "shots": "",
           "note": "Hugging Face reports 55.3 (HLE).",
           "markers": "",
-          "source": "Ollama model card"
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/glm-5.3-flash"
         }
       }
     },
@@ -597,7 +615,8 @@
           "shots": "",
           "note": "Hugging Face reports 28.3 (Terminal-Bench 3).",
           "markers": "",
-          "source": "Ollama model card"
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/glm-5.3"
         },
         "hle": {
           "value": "62.5",
@@ -607,7 +626,8 @@
           "shots": "",
           "note": "Hugging Face reports 62.5 (HLE).",
           "markers": "",
-          "source": "Ollama model card"
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/glm-5.3"
         }
       }
     },
@@ -645,7 +665,8 @@
           "shots": "",
           "note": "Hugging Face source: Model Card (https://huggingface.co/moonshotai/Kimi-K3)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://huggingface.co/moonshotai/Kimi-K3"
         },
         "hle": {
           "value": "56",
@@ -655,7 +676,8 @@
           "shots": "",
           "note": "Hugging Face source: Model Card (https://huggingface.co/moonshotai/Kimi-K3)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://huggingface.co/moonshotai/Kimi-K3"
         }
       }
     },
@@ -692,7 +714,8 @@
           "shots": "",
           "note": "Hugging Face source: Model Card (https://huggingface.co/zai-org/GLM-5.2)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://huggingface.co/zai-org/GLM-5.2"
         },
         "hle": {
           "value": "40.5",
@@ -702,7 +725,8 @@
           "shots": "",
           "note": "Hugging Face source: Model Card (https://huggingface.co/zai-org/GLM-5.2)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://huggingface.co/zai-org/GLM-5.2"
         }
       }
     },
@@ -793,7 +817,8 @@
           "shots": "",
           "note": "mean reward x100 over 46 tasks (partial credit); solved@0.95=3/46; official LHTB Harbor harness · Hugging Face source: LHTB leaderboard (https://zli12321.github.io/LHTB/leaderboard.html)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://zli12321.github.io/LHTB/leaderboard.html"
         },
         "swe_bench": {
           "value": "80.5",
@@ -803,7 +828,8 @@
           "shots": "",
           "note": "Evaluated on internal infrastructure using Claude Code as the scaffolding. Each test was run 4 times and the average was taken. · Hugging Face source: MiniMax-M3 model card (https://huggingface.co/MiniMaxAI/MiniMax-M3)",
           "markers": "",
-          "source": "Hugging Face (.eval_results)"
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://huggingface.co/MiniMaxAI/MiniMax-M3"
         }
       }
     }
