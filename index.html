@@ -495,7 +495,7 @@
     <div id="calc-results"></div>
   </section>
   <footer>
-    Generated 2026-12-15 15:57 UTC by <code>generate.py</code> &middot; Sources:
+    Generated 2026-12-15 16:03 UTC by <code>generate.py</code> &middot; Sources:
     <a href="https://ollama.com/search?c=cloud&amp;o=newest">ollama.com/search?c=cloud</a> and linked model pages.
   </footer>
 </main>
@@ -530,7 +530,7 @@ function sortBy(th) {
   });
   th.dataset.dir = asc ? 'asc' : 'desc';
   th.setAttribute('aria-sort', asc ? 'ascending' : 'descending');
-  th.querySelector('.arrow').textContent = asc ? '\\u25B2' : '\\u25BC';
+  th.querySelector('.arrow').textContent = asc ? '\u25B2' : '\u25BC';
   rows().sort((a, b) => compare(cellValue(a, col), cellValue(b, col), asc))
     .forEach(r => tbody.appendChild(r));
 }
@@ -587,8 +587,8 @@ const STORE_KEY = 'ollama-calc';
 let lastResults = [];
 
 function parseTokens(s) {
-  s = String(s).trim().toLowerCase().replace(/[,\\s_]/g, '');
-  const m = s.match(/^([0-9]*\\.?[0-9]+)([kmg])?$/);
+  s = String(s).trim().toLowerCase().replace(/[,\s_]/g, '');
+  const m = s.match(/^([0-9]*\.?[0-9]+)([kmg])?$/);
   if (!m) return NaN;
   return parseFloat(m[1]) * ({k: 1e3, m: 1e6, g: 1e9}[m[2]] || 1);
 }
