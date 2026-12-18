@@ -848,6 +848,475 @@
       "benchmark_status": "image-only",
       "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
       "benchmarks": {}
+    },
+    {
+      "name": "deepseek-v4-pro",
+      "peak": {
+        "input": 1.32,
+        "cached": 0.044,
+        "output": 3.96
+      },
+      "off": {
+        "input": 0.66,
+        "cached": 0.022,
+        "output": 1.98
+      },
+      "context": 1000000.0,
+      "size": 1650000000000.0,
+      "url": "https://ollama.com/library/deepseek-v4-pro",
+      "caps": [
+        "thinking",
+        "tools"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "1.65T parameters",
+      "updated": "Aug 13, 2026",
+      "discontinued": true,
+      "discontinued_since": "2026-12-04",
+      "benchmark_status": "",
+      "benchmark_note": "",
+      "benchmarks": {}
+    },
+    {
+      "name": "gemma4",
+      "peak": {
+        "input": 0.14,
+        "cached": 0.05,
+        "output": 0.4
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 256000.0,
+      "size": 32700000000.000004,
+      "url": "https://ollama.com/library/gemma4",
+      "caps": [
+        "audio",
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "256K tokens",
+      "size_text": "32.7B parameters",
+      "updated": "Oct 12, 2026",
+      "discontinued": true,
+      "discontinued_since": "2026-11-22",
+      "benchmark_status": "ok",
+      "benchmark_note": "Values are author-reported on the Ollama model card.",
+      "benchmarks": {
+        "gpqa": {
+          "value": "84.3%",
+          "source_label": "GPQA Diamond",
+          "column": "Gemma 4 31B",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/gemma4"
+        },
+        "livecodebench": {
+          "value": "80.0%",
+          "source_label": "LiveCodeBench v6",
+          "column": "Gemma 4 31B",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/gemma4"
+        },
+        "hle": {
+          "value": "19.5%",
+          "source_label": "HLE no tools",
+          "column": "Gemma 4 31B",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/gemma4"
+        },
+        "aime": {
+          "value": "89.2%",
+          "source_label": "AIME 2026 no tools",
+          "column": "Gemma 4 31B",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/gemma4"
+        },
+        "mmlu_pro": {
+          "value": "85.2%",
+          "source_label": "MMLU Pro",
+          "column": "Gemma 4 31B",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/gemma4"
+        }
+      }
+    },
+    {
+      "name": "gpt-oss:120b-cloud",
+      "peak": {
+        "input": 0.15,
+        "cached": 0.014,
+        "output": 0.6
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 128000.0,
+      "size": 120000000000.0,
+      "url": "https://ollama.com/library/gpt-oss:120b-cloud",
+      "caps": [
+        "thinking",
+        "tools"
+      ],
+      "context_text": "128K tokens",
+      "size_text": "120B parameters",
+      "updated": "Oct 9, 2026",
+      "discontinued": true,
+      "discontinued_since": "2026-10-19",
+      "benchmark_status": "",
+      "benchmark_note": "",
+      "benchmarks": {}
+    },
+    {
+      "name": "gpt-oss:20b-cloud",
+      "peak": {
+        "input": 0.07,
+        "cached": 0.035,
+        "output": 0.3
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 128000.0,
+      "size": 20000000000.0,
+      "url": "https://ollama.com/library/gpt-oss:20b-cloud",
+      "caps": [
+        "thinking",
+        "tools"
+      ],
+      "context_text": "128K tokens",
+      "size_text": "20B parameters",
+      "updated": "Oct 9, 2026",
+      "discontinued": true,
+      "discontinued_since": "2026-10-19",
+      "benchmark_status": "",
+      "benchmark_note": "",
+      "benchmarks": {}
+    },
+    {
+      "name": "kimi-k2.6",
+      "peak": {
+        "input": 0.95,
+        "cached": 0.16,
+        "output": 4.0
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 256000.0,
+      "size": 1040000000000.0,
+      "url": "https://ollama.com/library/kimi-k2.6",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "256K tokens",
+      "size_text": "1.04T parameters",
+      "updated": "Apr 20, 2026",
+      "discontinued": true,
+      "discontinued_since": "2026-12-03",
+      "benchmark_status": "",
+      "benchmark_note": "",
+      "benchmarks": {}
+    },
+    {
+      "name": "minimax-m2.7",
+      "peak": {
+        "input": 0.3,
+        "cached": 0.06,
+        "output": 1.2
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 200000.0,
+      "size": 229000000000.0,
+      "url": "https://ollama.com/library/minimax-m2.7",
+      "caps": [],
+      "context_text": "200K tokens",
+      "size_text": "229B parameters",
+      "updated": "",
+      "discontinued": true,
+      "discontinued_since": "2026-11-09",
+      "benchmark_status": "ok",
+      "benchmark_note": "Values are author-reported on the Ollama model card.",
+      "benchmarks": {
+        "terminal_bench": {
+          "value": "57.0%",
+          "source_label": "Terminal Bench 2",
+          "column": "M2.7",
+          "metric": "",
+          "shots": "",
+          "note": "No column matched minimax-m2.7; used the first value column (M2.7).",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/minimax-m2.7"
+        },
+        "swe_bench": {
+          "value": "52.7",
+          "source_label": "Multi SWE Bench",
+          "column": "M2.7",
+          "metric": "",
+          "shots": "",
+          "note": "No column matched minimax-m2.7; used the first value column (M2.7).",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/minimax-m2.7"
+        }
+      }
+    },
+    {
+      "name": "minimax-m3",
+      "peak": {
+        "input": 0.6,
+        "cached": 0.12,
+        "output": 2.4
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 512000.0,
+      "size": null,
+      "url": "https://ollama.com/library/minimax-m3",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "512K tokens",
+      "size_text": "",
+      "updated": "Jun 1, 2026",
+      "discontinued": true,
+      "discontinued_since": "2026-12-18",
+      "benchmark_status": "ok",
+      "benchmark_note": "Values are author-reported on Ollama model cards and Hugging Face.",
+      "benchmarks": {
+        "terminal_bench": {
+          "value": "38.5",
+          "source_label": "Terminal-Bench",
+          "column": "LHTB leaderboard",
+          "metric": "lhtb",
+          "shots": "",
+          "note": "mean reward x100 over 46 tasks (partial credit); solved@0.95=3/46; official LHTB Harbor harness · Hugging Face source: LHTB leaderboard (https://zli12321.github.io/LHTB/leaderboard.html)",
+          "markers": "",
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://zli12321.github.io/LHTB/leaderboard.html"
+        },
+        "swe_bench": {
+          "value": "80.5",
+          "source_label": "SWE-bench Verified",
+          "column": "MiniMax-M3 model card",
+          "metric": "swe_bench_%_resolved",
+          "shots": "",
+          "note": "Evaluated on internal infrastructure using Claude Code as the scaffolding. Each test was run 4 times and the average was taken. · Hugging Face source: MiniMax-M3 model card (https://huggingface.co/MiniMaxAI/MiniMax-M3)",
+          "markers": "",
+          "source": "Hugging Face (.eval_results)",
+          "citation": "https://huggingface.co/MiniMaxAI/MiniMax-M3"
+        }
+      }
+    },
+    {
+      "name": "mistral-large-3:675b-cloud",
+      "peak": {
+        "input": 0.5,
+        "cached": null,
+        "output": 1.5
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 256000.0,
+      "size": 675000000000.0,
+      "url": "https://ollama.com/library/mistral-large-3:675b-cloud",
+      "caps": [],
+      "context_text": "256K tokens",
+      "size_text": "675B parameters",
+      "updated": "",
+      "discontinued": true,
+      "discontinued_since": "2026-10-31",
+      "benchmark_status": "",
+      "benchmark_note": "",
+      "benchmarks": {}
+    },
+    {
+      "name": "nemotron-3-nano:30b-cloud",
+      "peak": {
+        "input": 0.06,
+        "cached": null,
+        "output": 0.24
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 1000000.0,
+      "size": 30000000000.0,
+      "url": "https://ollama.com/library/nemotron-3-nano:30b-cloud",
+      "caps": [
+        "thinking",
+        "tools"
+      ],
+      "context_text": "1M tokens",
+      "size_text": "30B parameters",
+      "updated": "Oct 17, 2026",
+      "discontinued": true,
+      "discontinued_since": "2026-10-31",
+      "benchmark_status": "",
+      "benchmark_note": "",
+      "benchmarks": {}
+    },
+    {
+      "name": "nemotron-3-super",
+      "peak": {
+        "input": 0.015,
+        "cached": 0.015,
+        "output": 0.6
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 256000.0,
+      "size": 120000000000.0,
+      "url": "https://ollama.com/library/nemotron-3-super",
+      "caps": [
+        "thinking",
+        "tools"
+      ],
+      "context_text": "256K tokens",
+      "size_text": "120B parameters",
+      "updated": "Mar 11, 2026",
+      "discontinued": true,
+      "discontinued_since": "2026-11-05",
+      "benchmark_status": "ok",
+      "benchmark_note": "Values are author-reported on the Ollama model card.",
+      "benchmarks": {
+        "gpqa": {
+          "value": "79.23",
+          "source_label": "GPQA (no tools)",
+          "column": "Nemotron 3 Super",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/nemotron-3-super"
+        },
+        "livecodebench": {
+          "value": "81.19",
+          "source_label": "LiveCodeBench (v5 2024-07 to 2024-12)",
+          "column": "Nemotron 3 Super",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/nemotron-3-super"
+        },
+        "terminal_bench": {
+          "value": "31.00",
+          "source_label": "Terminal Bench Core 2.0",
+          "column": "Nemotron 3 Super",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/nemotron-3-super"
+        },
+        "hle": {
+          "value": "18.26",
+          "source_label": "HLE (no tools)",
+          "column": "Nemotron 3 Super",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/nemotron-3-super"
+        },
+        "aime": {
+          "value": "90.21",
+          "source_label": "AIME25 (no tools)",
+          "column": "Nemotron 3 Super",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/nemotron-3-super"
+        },
+        "ifbench": {
+          "value": "72.56",
+          "source_label": "IFBench (prompt)",
+          "column": "Nemotron 3 Super",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/nemotron-3-super"
+        },
+        "swe_bench": {
+          "value": "45.78",
+          "source_label": "SWE-Bench Multilingual (OpenHands)",
+          "column": "Nemotron 3 Super",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/nemotron-3-super"
+        },
+        "mmlu_pro": {
+          "value": "83.73",
+          "source_label": "MMLU-Pro",
+          "column": "Nemotron 3 Super",
+          "metric": "",
+          "shots": "",
+          "note": "",
+          "markers": "",
+          "source": "Ollama model card",
+          "citation": "https://ollama.com/library/nemotron-3-super"
+        }
+      }
     }
   ]
 }
