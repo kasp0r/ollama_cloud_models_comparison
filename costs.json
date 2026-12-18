@@ -24,6 +24,8 @@
       "context_text": "64K tokens",
       "size_text": "56.8B parameters",
       "updated": "Dec 17, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "image-only",
       "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
       "benchmarks": {}
@@ -50,6 +52,8 @@
       "context_text": "1M tokens",
       "size_text": "1.1T parameters",
       "updated": "Dec 1, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on Ollama model cards and Hugging Face.",
       "benchmarks": {
@@ -89,6 +93,8 @@
       "context_text": "1M tokens",
       "size_text": "744B parameters",
       "updated": "Dec 1, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "no-table",
       "benchmark_note": "No benchmark table found on the Ollama model card.",
       "benchmarks": {}
@@ -116,6 +122,8 @@
       "context_text": "1M tokens",
       "size_text": "774B parameters",
       "updated": "Nov 19, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "no-table",
       "benchmark_note": "No benchmark table found on the Ollama model card.",
       "benchmarks": {}
@@ -143,6 +151,8 @@
       "context_text": "1M tokens",
       "size_text": "594B parameters",
       "updated": "Nov 12, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on Ollama model cards and Hugging Face.",
       "benchmarks": {
@@ -215,6 +225,8 @@
       "context_text": "1M tokens",
       "size_text": "2.81T parameters",
       "updated": "Nov 4, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "no-table",
       "benchmark_note": "No benchmark table found on the Ollama model card.",
       "benchmarks": {}
@@ -242,6 +254,8 @@
       "context_text": "976K tokens",
       "size_text": "428B parameters",
       "updated": "Oct 19, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on Ollama model cards and Hugging Face.",
       "benchmarks": {
@@ -291,6 +305,8 @@
       "context_text": "1M tokens",
       "size_text": "501B parameters",
       "updated": "Oct 16, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on the Ollama model card.",
       "benchmarks": {
@@ -396,6 +412,8 @@
       "context_text": "1M tokens",
       "size_text": "822B parameters",
       "updated": "Oct 15, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "no-table",
       "benchmark_note": "No benchmark table found on the Ollama model card.",
       "benchmarks": {}
@@ -423,6 +441,8 @@
       "context_text": "1M tokens",
       "size_text": "1.05T parameters",
       "updated": "Oct 6, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "no-table",
       "benchmark_note": "No benchmark table found on the Ollama model card.",
       "benchmarks": {}
@@ -449,6 +469,8 @@
       "context_text": "64K tokens",
       "size_text": "27.4B parameters",
       "updated": "Oct 14, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "no-benchmarks",
       "benchmark_note": "The model card has a benchmark table, but none of the tracked top 10.",
       "benchmarks": {}
@@ -476,6 +498,8 @@
       "context_text": "1M tokens",
       "size_text": "309B parameters",
       "updated": "Sep 22, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on the Ollama model card.",
       "benchmarks": {
@@ -515,6 +539,8 @@
       "context_text": "1M tokens",
       "size_text": "1.02T parameters",
       "updated": "Sep 22, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on the Ollama model card.",
       "benchmarks": {
@@ -554,6 +580,8 @@
       "context_text": "1M tokens",
       "size_text": "763B parameters",
       "updated": "Dec 14, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "no-table",
       "benchmark_note": "No benchmark table found on the Ollama model card.",
       "benchmarks": {}
@@ -581,6 +609,8 @@
       "context_text": "1M tokens",
       "size_text": "321B parameters",
       "updated": "Aug 26, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on Ollama model cards and Hugging Face.",
       "benchmarks": {
@@ -630,6 +660,8 @@
       "context_text": "1M tokens",
       "size_text": "753B parameters",
       "updated": "Aug 28, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on Ollama model cards and Hugging Face.",
       "benchmarks": {
@@ -680,6 +712,8 @@
       "context_text": "1M tokens",
       "size_text": "2.81T parameters",
       "updated": "Jul 27, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on Ollama model cards and Hugging Face.",
       "benchmarks": {
@@ -729,6 +763,8 @@
       "context_text": "976K tokens",
       "size_text": "756B parameters",
       "updated": "Jun 16, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "ok",
       "benchmark_note": "Values are author-reported on Ollama model cards and Hugging Face.",
       "benchmarks": {
@@ -779,6 +815,8 @@
       "context_text": "256K tokens",
       "size_text": "1.04T parameters",
       "updated": "Jun 13, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "no-benchmarks",
       "benchmark_note": "The model card has a benchmark table, but none of the tracked top 10.",
       "benchmarks": {}
@@ -805,6 +843,8 @@
       "context_text": "256K tokens",
       "size_text": "550B parameters",
       "updated": "Jun 4, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
       "benchmark_status": "image-only",
       "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
       "benchmarks": {}
