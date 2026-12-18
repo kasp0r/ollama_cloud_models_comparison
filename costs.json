@@ -1,7 +1,33 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-18",
   "source": "https://ollama.com/search?c=cloud&o=newest",
   "models": [
+    {
+      "name": "clef-2",
+      "peak": {
+        "input": 0.24,
+        "cached": null,
+        "output": null
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 64000.0,
+      "size": 56800000000.0,
+      "url": "https://ollama.com/library/clef-2",
+      "caps": [
+        "decision",
+        "vision"
+      ],
+      "context_text": "64K tokens",
+      "size_text": "56.8B parameters",
+      "updated": "Dec 17, 2026",
+      "benchmark_status": "image-only",
+      "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
+      "benchmarks": {}
+    },
     {
       "name": "ergo",
       "peak": {
@@ -782,56 +808,6 @@
       "benchmark_status": "image-only",
       "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
       "benchmarks": {}
-    },
-    {
-      "name": "minimax-m3",
-      "peak": {
-        "input": 0.6,
-        "cached": 0.12,
-        "output": 2.4
-      },
-      "off": {
-        "input": null,
-        "cached": null,
-        "output": null
-      },
-      "context": 512000.0,
-      "size": null,
-      "url": "https://ollama.com/library/minimax-m3",
-      "caps": [
-        "thinking",
-        "tools",
-        "vision"
-      ],
-      "context_text": "512K tokens",
-      "size_text": "",
-      "updated": "Jun 1, 2026",
-      "benchmark_status": "ok",
-      "benchmark_note": "Values are author-reported on Ollama model cards and Hugging Face.",
-      "benchmarks": {
-        "terminal_bench": {
-          "value": "38.5",
-          "source_label": "Terminal-Bench",
-          "column": "LHTB leaderboard",
-          "metric": "lhtb",
-          "shots": "",
-          "note": "mean reward x100 over 46 tasks (partial credit); solved@0.95=3/46; official LHTB Harbor harness · Hugging Face source: LHTB leaderboard (https://zli12321.github.io/LHTB/leaderboard.html)",
-          "markers": "",
-          "source": "Hugging Face (.eval_results)",
-          "citation": "https://zli12321.github.io/LHTB/leaderboard.html"
-        },
-        "swe_bench": {
-          "value": "80.5",
-          "source_label": "SWE-bench Verified",
-          "column": "MiniMax-M3 model card",
-          "metric": "swe_bench_%_resolved",
-          "shots": "",
-          "note": "Evaluated on internal infrastructure using Claude Code as the scaffolding. Each test was run 4 times and the average was taken. · Hugging Face source: MiniMax-M3 model card (https://huggingface.co/MiniMaxAI/MiniMax-M3)",
-          "markers": "",
-          "source": "Hugging Face (.eval_results)",
-          "citation": "https://huggingface.co/MiniMaxAI/MiniMax-M3"
-        }
-      }
     }
   ]
 }
