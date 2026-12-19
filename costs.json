@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "source": "https://ollama.com/search?c=cloud&o=newest",
   "models": [
     {
@@ -150,7 +150,7 @@
       ],
       "context_text": "1M tokens",
       "size_text": "594B parameters",
-      "updated": "Nov 12, 2026",
+      "updated": "Dec 19, 2026",
       "discontinued": false,
       "discontinued_since": "",
       "benchmark_status": "ok",
