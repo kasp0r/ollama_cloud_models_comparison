@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-24",
   "source": "https://ollama.com/search?c=cloud&o=newest",
   "models": [
     {
@@ -476,6 +476,35 @@
       "benchmarks": {}
     },
     {
+      "name": "nemotron-3.5-super",
+      "peak": {
+        "input": 0.19,
+        "cached": 0.025,
+        "output": 0.63
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 256000.0,
+      "size": 124000000000.0,
+      "url": "https://ollama.com/library/nemotron-3.5-super",
+      "caps": [
+        "thinking",
+        "tools",
+        "vision"
+      ],
+      "context_text": "256K tokens",
+      "size_text": "124B parameters",
+      "updated": "Dec 21, 2026",
+      "discontinued": false,
+      "discontinued_since": "",
+      "benchmark_status": "no-table",
+      "benchmark_note": "No benchmark table found on the Ollama model card.",
+      "benchmarks": {}
+    },
+    {
       "name": "mimo-v2.6-flash",
       "peak": {
         "input": 0.14,
@@ -819,34 +848,6 @@
       "discontinued_since": "",
       "benchmark_status": "no-benchmarks",
       "benchmark_note": "The model card has a benchmark table, but none of the tracked top 10.",
-      "benchmarks": {}
-    },
-    {
-      "name": "nemotron-3-ultra",
-      "peak": {
-        "input": 0.1,
-        "cached": 0.1,
-        "output": 3.0
-      },
-      "off": {
-        "input": null,
-        "cached": null,
-        "output": null
-      },
-      "context": 256000.0,
-      "size": 550000000000.0,
-      "url": "https://ollama.com/library/nemotron-3-ultra",
-      "caps": [
-        "thinking",
-        "tools"
-      ],
-      "context_text": "256K tokens",
-      "size_text": "550B parameters",
-      "updated": "Jun 4, 2026",
-      "discontinued": false,
-      "discontinued_since": "",
-      "benchmark_status": "image-only",
-      "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
       "benchmarks": {}
     },
     {
@@ -1317,6 +1318,34 @@
           "citation": "https://ollama.com/library/nemotron-3-super"
         }
       }
+    },
+    {
+      "name": "nemotron-3-ultra",
+      "peak": {
+        "input": 0.1,
+        "cached": 0.1,
+        "output": 3.0
+      },
+      "off": {
+        "input": null,
+        "cached": null,
+        "output": null
+      },
+      "context": 256000.0,
+      "size": 550000000000.0,
+      "url": "https://ollama.com/library/nemotron-3-ultra",
+      "caps": [
+        "thinking",
+        "tools"
+      ],
+      "context_text": "256K tokens",
+      "size_text": "550B parameters",
+      "updated": "Jun 4, 2026",
+      "discontinued": true,
+      "discontinued_since": "2026-12-24",
+      "benchmark_status": "image-only",
+      "benchmark_note": "Benchmarks are shown as images or prose, not a parseable table.",
+      "benchmarks": {}
     }
   ]
 }
